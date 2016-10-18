@@ -7,16 +7,16 @@ Person(**PId**, Name)
 
 Administrator(**PId**, Name, Adminrechte)
 
-User(**PId**, Name, Userrechte, _StadtId1_)
+User(**PId**, Name, Userrechte, _StadtId_)
 
 FK: foreign key (StadtId1) references (StadtId)
 
 Stadtplan(**StadtId**, Bezeichnung)
 
-Strassenabschhnitt(**AId**, Objekt, _StadtId1_)
+Strassenabschhnitt(**AId**, Objekt, _StadtId_)
 
 FK: foreign key (StadtId1) references (StadtId)
 
-Sehenswürdigkeit(**SId**, Name, Koordinaten, Beschreibung, _AId1_)
+Sehenswürdigkeit(**SId**, Name, Koordinaten, Beschreibung, _AId_)
 
 FK: foreign key (AId1) references (AId)
