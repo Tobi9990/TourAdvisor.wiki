@@ -1,6 +1,5 @@
 # Konzeptionelles Modell
-![Konzeptionelles Modell](https://github.com/Tobi9990/TourAdvisor/blob/master/Datenmodelle/Konzeptionelles_Modell.PNG)
-![Konzeptionelles Modell überarbeitet](https://drive.google.com/drive/folders/0BzInzYNAOl0OZm5JYmxTWmJTdjg/Konzeptionelles_Modell.PNG)
+![Konzeptionelles Modell](https://github.com/Tobi9990/TourAdvisor/blob/master/Datenmodelle/Konzeptionelles_Modell_überarbeitet.jpg)
 
 # Logisches Modell
 
