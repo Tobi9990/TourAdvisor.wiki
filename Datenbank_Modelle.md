@@ -5,9 +5,11 @@
 
 Person(**PId**, Name)
 
-Administrator(**PId**, Name, Adminrechte)
+Administrator(**PId**, Name, Adminrechte, _StadtId1_)
 
-User(**PId**, Name, Userrechte, _StadtId_)
+FK: foreign key (StadtId1) references (StadtId)
+
+User(**PId**, Name, Userrechte, _StadtId1_)
 
 FK: foreign key (StadtId1) references (StadtId)
 
