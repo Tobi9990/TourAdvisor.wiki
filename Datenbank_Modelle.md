@@ -23,4 +23,4 @@ Sehenswürdigkeit(**SId**, Name, Koordinaten, Beschreibung, _AId1_)
 
 FK: foreign key (AId1) references (AId)
 
-Sehenswürdigkeit_angesehen (**PId**, **SId**)
+Sehenswürdigkeit_angesehen (_**PId**_, _**SId**_)
