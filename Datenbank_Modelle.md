@@ -15,10 +15,12 @@ FK: foreign key (StadtId1) references (StadtId)
 
 Stadtplan(**StadtId**, Bezeichnung)
 
-Strassenabschhnitt(**AId**, Objekt, _StadtId_)
+Strassenabschhnitt(**AId**, Objekt, _StadtId1_)
 
 FK: foreign key (StadtId1) references (StadtId)
 
-Sehenswürdigkeit(**SId**, Name, Koordinaten, Beschreibung, _AId_)
+Sehenswürdigkeit(**SId**, Name, Koordinaten, Beschreibung, _AId1_)
 
 FK: foreign key (AId1) references (AId)
+
+Sehenswürdigkeit_angesehen (**PId**, **SId**)
