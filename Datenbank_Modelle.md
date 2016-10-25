@@ -7,6 +7,7 @@ Primary Key: **Text**
 
 Foreign Key: _Text_
 
+
 Person(**PId**, Name)
 
 Administrator(**PId**, Name, Adminrechte, _StadtId1_)
