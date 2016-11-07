@@ -1,5 +1,5 @@
 # Konzeptionelles Modell
-![Konzeptionelles Modell](https://github.com/Tobi9990/TourAdvisor/blob/master/Bilder/Datenmodelle/Konzeptionelles_Modell_überarbeitet1.jpg)
+![Konzeptionelles Modell](https://github.com/Tobi9990/TourAdvisor/blob/master/Bilder/Datenmodelle/Konzeptionelles_Modell_überarbeitet.jpg)
 
 # Logisches Modell
 
