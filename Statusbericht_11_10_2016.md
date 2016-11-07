@@ -8,4 +8,5 @@ Genaue Definition unserer Aufgaben bestimmen (Aufgabenpakete)
 
 Regelung der Arbeitsteilung
 
+
 Mock-Up wurde vorgearbeitet.
