@@ -53,6 +53,7 @@ Stid number(4),
 foreign key (pid) references Person(Pid), 
 
 foreign key (Stid) references Stadtplan(Stid) 
+
 );
 
 create table strassenabschnitt( 
