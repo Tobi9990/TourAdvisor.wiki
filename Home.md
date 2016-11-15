@@ -14,9 +14,9 @@
 
 ### Mock - up
 
->[WPF Anwendung](https://github.com/Tobi9990/TourAdvisor/Bilder/Mock-Up/C#/WpfAnwendung.png)
+>[WPF Anwendung](https://github.com/Tobi9990/TourAdvisor/tree/master/Bilder/Mock-Up/C#/WpfAnwendung.png)
 
->[Java Anwendung](https://github.com/Tobi9990/TourAdvisor/Bilder/Mock-Up/Java/AndroidApp.png)
+>[Java Anwendung](https://github.com/Tobi9990/TourAdvisor/tree/master/Bilder/Mock-Up/Java/AndroidApp.png)
 
 ### Datenmodelle
 
