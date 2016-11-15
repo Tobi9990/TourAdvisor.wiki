@@ -10,6 +10,14 @@
 
 >[Statusbericht 08.11.2016](https://github.com/Tobi9990/TourAdvisor/wiki/Statusbericht_08_11_2016)
 
+>[Statusbericht 15.11.2016](https://github.com/Tobi9990/TourAdvisor/wiki/Statusbericht_15_11_2016)
+
+### Mock - up
+
+>[WPF Anwendung](https://github.com/Tobi9990/TourAdvisor/Bilder/C#/WPFAnwendung.png)
+
+>[Java Anwendung](https://github.com/Tobi9990/TourAdvisor/Bilder/Java/AndroidApp.png)
+
 ### Datenmodelle
 
 >[Konzeptionelles, Logisches Modell](https://github.com/Tobi9990/TourAdvisor/wiki/Konzeptionelles_Logisches_Modell)
