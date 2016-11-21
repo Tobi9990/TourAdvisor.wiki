@@ -1,4 +1,4 @@
-# TourAdvisor
+# TourAdvisor Wiki
 
 ##[Projektanforderung](https://github.com/Tobi9990/TourAdvisor/wiki/Projektanforderung)
 
