@@ -2,6 +2,8 @@
 
 ###[Projektanforderung](https://github.com/Tobi9990/TourAdvisor/wiki/Projektanforderung)
 
+###[Meilensteine](https://github.com/Tobi9990/TourAdvisor/wiki/Meilensteine)
+
 ###[Statusberichte](https://github.com/Tobi9990/TourAdvisor/wiki/Statusberichte)
 
 ###[Arbeitszuteilung](https://github.com/Tobi9990/TourAdvisor/wiki/Arbeitszuteilung)
