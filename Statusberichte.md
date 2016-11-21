@@ -1,0 +1,90 @@
+### 11-10-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li> Konzeptionelles Modell wurde erstellt </li> 
+<li> Mockups wurden vorgearbeitet </li> 
+</ul>
+#### Ausstehende Aufgaben:
+<ul>
+<li> Logisches und Physisches Modell </li> 
+<li> Genaue Definition unserer Aufgaben bestimmen (Aufgabenpakete) </li> 
+<li> Regelung der Arbeitsteilung </li> 
+</ul>
+
+***
+
+### 18-10-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li> Arbeitszuteilung </li> 
+</ul>
+#### Ausstehende Aufgaben:
+<ul> 
+<li> Definition der Arbeitspakete </li> 
+<li>  Logisches und Physisches Modell </li> 
+</ul>
+
+***
+
+### 25-10-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li> Arbeitspakete definiert </li> 
+<li> Überarbeitung des Konzeptuellen Modells </li> 
+<li> Logisches Modell </li> 
+</ul>
+#### Ausstehende Aufgaben:
+<ul>
+<li> Physisches Modell </li> 
+</ul>
+
+***
+
+### 8-11-2016:
+#### Erledigte Aufgabe:
+<ul>
+<li> Physisches Modell </li> 
+</ul>
+#### Ausstehende Aufgaben:
+<ul> 
+<li> C# Stadtplanverwaltung für einen Administrator </li> 
+<li> Java Fx Stadtplan Programm für User </li> 
+</ul>
+
+***
+
+### 15-11-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li> C# Stadtplanverwaltung </li>
+<li> User Interface </li>
+<li>
+Business Logic:
+<ul>
+<li> Administrator kann Sehenswürdigkeiten in den Stadtplan eintragen. </li>
+</ul> 
+</li>
+<li> Java Fx User Interface </li>
+</ul> 
+#### Ausstehende Aufgaben:
+<ul>
+<li>
+Java Fx Business Logic
+<ul>
+<li> Anzeige aller Sehenswürdigkeiten im Stadtplan </li>
+<li> Überprüfung ob neue Sehenswürdigkeiten hinzugefügt wurden. (Thread) </li>
+</ul> 
+</li>
+</ul>
+
+***
+
+### 22-11-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li></li>
+</ul>
+#### Ausstehende Aufgaben:
+<ul>
+<li></li>
+</ul>
