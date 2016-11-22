@@ -82,9 +82,7 @@ Java Fx Business Logic
 ### 22-11-2016:
 #### Erledigte Aufgaben:
 <ul>
-<li></li>
-</ul>
-#### Ausstehende Aufgaben:
-<ul>
-<li></li>
+<li>Überarbeitung der Meilensteine</li>
+<li> Erweiterung der C# Anwendung </li>
+<li> Fehlerbehebung --> Sehenswürdigkeiten werden jetzt richtig in die Datenbank eingetragen.</li>
 </ul>
