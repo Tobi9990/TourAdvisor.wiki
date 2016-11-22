@@ -84,5 +84,10 @@ Java Fx Business Logic
 <ul>
 <li>Überarbeitung der Meilensteine</li>
 <li> Erweiterung der C# Anwendung </li>
-<li> Fehlerbehebung --> Sehenswürdigkeiten werden jetzt richtig in die Datenbank eingetragen.</li>
+<li> Fehlerbehebung --> Sehenswürdigkeiten werden jetzt richtig in die Datenbank eingetragen. </li>
+<li>
+<ul>
+<li> Verwendung einer Prozedur, die Sehenswürdigkeiten mit einem Namen, Beschreibung hinzufügt</li>
+</ul>
+</li>
 </ul>
