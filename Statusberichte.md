@@ -96,6 +96,7 @@ Java Fx Business Logic
 ### 29-11-2016:
 #### Erledigte Aufgaben:
 <ul>
+<li> Bearbeitung der Admin und User Tabelle </li>
 <li> Admin Login Formular</li>
 </ul>
 
