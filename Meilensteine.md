@@ -1,5 +1,5 @@
-#### [Konzept des Projektes definieren](https://github.com/Tobi9990/TourAdvisor/milestone/8)
-#### [Projekt Datenmodellierung](https://github.com/Tobi9990/TourAdvisor/milestone/4)
-#### [Finalisierung der C# Anwendung (Admin)](https://github.com/Tobi9990/TourAdvisor/milestone/6)
-#### [Finalisierung der Java Fx Anwendung (User)](https://github.com/Tobi9990/TourAdvisor/milestone/9)
+#### [Konzept des Projektes definieren](https://github.com/Tobi9990/TourAdvisor/milestone/8) erledigt
+#### [Projekt Datenmodellierung](https://github.com/Tobi9990/TourAdvisor/milestone/4) erledigt
+#### [Finalisierung der C# Anwendung (Admin)](https://github.com/Tobi9990/TourAdvisor/milestone/6) offen
+#### [Finalisierung der Java Fx Anwendung (User)](https://github.com/Tobi9990/TourAdvisor/milestone/9) offen
 
