@@ -110,6 +110,6 @@ Java Fx Business Logic
 
 #### Ausstehende Aufgaben:
 <ul>
-<li> Vorhandene Sehenswürdigkeiten angzeigen und bearbeiten </li>
+<li> Vorhandene Sehenswürdigkeiten anzeigen und bearbeiten </li>
 </ul>
 
