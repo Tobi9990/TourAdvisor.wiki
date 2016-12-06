@@ -100,4 +100,14 @@ Java Fx Business Logic
 <li> Admin Login Formular</li>
 </ul>
 
+### 06-12-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li>Fehlerbehebung bezüglich Passwort des Admins</li>
+</ul>
+
+#### Ausstehende Aufgaben:
+<ul>
+<li> Vorhandene Sehenswürdigkeiten angzeigen und bearbeiten </li>
+</ul>
 
