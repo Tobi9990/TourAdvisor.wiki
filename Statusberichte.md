@@ -128,6 +128,8 @@ C# Stadtplanverwaltung
 <li>
 C# Stadtplanverwaltung
 <ul><li>Vorhandene Sehenswürdigkeiten bearbeiten</li>
+
+#### Ausstehende Aufgaben:
     <li>Admin hat Liste von Usern </li>
     <li>User wird bei besuchter Sehenswürdigkeit mit Datum vermerkt</li>
 </ul></li>
