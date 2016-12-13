@@ -96,6 +96,7 @@ Java Fx Business Logic
 ### 29-11-2016:
 #### Erledigte Aufgaben:
 <ul>
+<li> C# Stadtplanverwaltung </li>
 <li> Bearbeitung der Admin und User Tabelle </li>
 <li> Admin Login Formular</li>
 </ul>
@@ -105,11 +106,25 @@ Java Fx Business Logic
 ### 06-12-2016:
 #### Erledigte Aufgaben:
 <ul>
-<li>Fehlerbehebung bezüglich Passwort des Admins</li>
+<li> C# Stadtplanverwaltung </li>
+<li><ul><li>Fehlerbehebung bezüglich Passwort des Admins</li></ul></li>
 </ul>
 
 #### Ausstehende Aufgaben:
 <ul>
-<li> Vorhandene Sehenswürdigkeiten anzeigen und bearbeiten </li>
+<li> C# Stadtplanverwaltung </li>
+<li><ul><li> Vorhandene Sehenswürdigkeiten anzeigen und bearbeiten </li></ul></li>
 </ul>
+
+
+*** 
+
+### 13-12-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li> C# Stadtplanverwaltung </li>
+<li><ul><li>Vorhandene Sehenswürdigkeiten bearbeiten</li></ul></li>
+</ul>
+
+
 
