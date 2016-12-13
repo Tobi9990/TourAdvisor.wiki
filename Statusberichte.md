@@ -127,7 +127,7 @@ C# Stadtplanverwaltung
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul><li>Vorhandene Sehenswürdigkeiten bearbeiten</li></ul>
+<ul><li>Vorhandene Sehenswürdigkeiten bearbeiten</li></ul></li>
 
 #### Ausstehende Aufgaben:
     <li>Admin hat Liste von Usern </li>
