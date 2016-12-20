@@ -135,6 +135,21 @@ C# Stadtplanverwaltung
     <li>User wird bei besuchter Sehenswürdigkeit mit Datum vermerkt</li>
 </ul>
 
+*** 
+
+### 20-12-2016:
+#### Erledigte Aufgaben:
+<ul>
+<li>
+C# Stadtplanverwaltung
+<ul><li>Admin hat Liste von Usern</li></ul></li> </ul>
+
+#### Ausstehende Aufgaben:
+<ul>
+    <li>User wird bei besuchter Sehenswürdigkeit mit Datum vermerkt</li>
+</ul>
+
+
 
 
 
