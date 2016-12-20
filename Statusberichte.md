@@ -132,10 +132,11 @@ C# Stadtplanverwaltung
 #### Ausstehende Aufgaben:
 <ul>
     <li>Admin hat Liste von Usern </li>
-    <li>User wird bei besuchter Sehenswürdigkeit mit Datum vermerkt</li>
-</ul>
+ </ul>
+***
 
-
-
-
-
+#### Erledigte Aufgaben:
+<ul>
+<li>
+C# Stadtplanverwaltung
+<ul><li>Admin hat Liste von Usern</li></ul></li> </ul>
