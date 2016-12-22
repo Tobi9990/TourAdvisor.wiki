@@ -1,5 +1,5 @@
 # Konzeptionelles Modell
-![Konzeptionelles Modell](https://www.dropbox.com/home/htlvillach/5ahifs/BSD(REL%2CEDK)/Datenmodelle?preview=Konzeptionelles_Modell_%C3%BCberarbeitet.jpg)
+![Konzeptionelles Modell](https://github.com/Tobi9990/TourAdvisor/blob/master/Bilder/Datenmodelle/Konzeptionelles_Modell_%C3%BCberarbeitet.jpg)
 
 # Logisches Modell
 
