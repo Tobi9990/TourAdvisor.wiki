@@ -84,7 +84,7 @@ Java Fx Business Logic
 <ul>
 <li>Überarbeitung der Meilensteine</li>
 <li> Erweiterung der C# Anwendung </li>
-<li> Fehlerbehebung --> Sehenswürdigkeiten werden jetzt richtig in die Datenbank eingetragen. </li>
+<li> Fehlerbehebung --> Sehenswürdigkeiten werden jetzt richtig in die Datenbank eingetragen. (Add)</li>
 <ul>
 <li> Verwendung einer Prozedur, die Sehenswürdigkeiten mit einem Namen, Beschreibung hinzufügt </li>
 </ul>
@@ -116,7 +116,7 @@ C# Stadtplanverwaltung
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul><li> Vorhandene Sehenswürdigkeiten anzeigen und bearbeiten </li></ul></li>
+<ul><li> Vorhandene Sehenswürdigkeiten anzeigen und bearbeiten (Update)</li></ul></li>
 </ul>
 
 
@@ -127,16 +127,52 @@ C# Stadtplanverwaltung
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul><li>Vorhandene Sehenswürdigkeiten bearbeiten</li></ul></li> </ul>
+<ul>
+<li>Vorhandene Sehenswürdigkeiten bearbeiten (Update)</li>
+</ul></li> </ul>
 
 #### Ausstehende Aufgaben:
 <ul>
     <li>Admin hat Liste von Usern </li>
  </ul>
+
 ***
 ### 20.12.2016
 #### Erledigte Aufgaben:
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul><li>Admin hat Liste von Usern</li></ul></li> </ul>
+<ul>
+<li>Vorhandene Sehenswürdigkeiten löschen</li>
+<li>Admin hat Liste von Usern</li>
+</ul>
+</li> 
+</ul>
+
+***
+
+### 27.12.2016
+#### Erledigte Aufgaben:
+<ul>
+<li>
+C# Stadtplanverwaltung
+<ul>
+<li> </li>
+</ul>
+</li> 
+</ul>
+
+***
+
+### 10.01.2017
+#### Erledigte Aufgaben:
+<ul>
+<li>
+C# Stadtplanverwaltung
+<ul>
+<li> </li>
+</ul>
+</li> 
+</ul>
+
+***
