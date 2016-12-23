@@ -4,7 +4,7 @@
 <li> Logisches Modell                          erledigt </li>
 <li> Physisches Modell (Oracle Spatial)  -      erledigt </li>
 <li> Sehenswürdigkeit hinzufügen         -      erledigt </li>
-<li> Sehenswürdigkeit ändern/löschen      -     offen    </li>
+<li> Sehenswürdigkeit ändern/löschen      -     erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
 </ul>
 
