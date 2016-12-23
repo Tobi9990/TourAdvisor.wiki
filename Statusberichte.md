@@ -129,15 +129,19 @@ C# Stadtplanverwaltung
 C# Stadtplanverwaltung
 <ul>
 <li>Vorhandene Sehenswürdigkeiten bearbeiten (Update)</li>
-</ul></li> </ul>
-
+</ul>
+</li> 
+</ul>
 #### Ausstehende Aufgaben:
 <ul>
-    <li>Admin hat Liste von Usern </li>
- </ul>
+<li>
+C# Stadtplanverwaltung
+<ul><li>Admin hat Liste von Usern </li></ul></li>
+</ul>
 
 ***
-### 20.12.2016
+
+### 20-12-2016:
 #### Erledigte Aufgaben:
 <ul>
 <li>
@@ -156,9 +160,6 @@ C# Stadtplanverwaltung
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul>
-<li> </li>
-</ul>
 </li> 
 </ul>
 
@@ -169,9 +170,6 @@ C# Stadtplanverwaltung
 <ul>
 <li>
 C# Stadtplanverwaltung
-<ul>
-<li> </li>
-</ul>
 </li> 
 </ul>
 
