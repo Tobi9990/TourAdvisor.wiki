@@ -168,9 +168,7 @@ C# Stadtplanverwaltung
 ### 10.01.2017
 #### Erledigte Aufgaben:
 <ul>
-<li>
-C# Stadtplanverwaltung
-</li> 
+
 </ul>
 
 ***
