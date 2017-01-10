@@ -155,20 +155,15 @@ C# Stadtplanverwaltung
 
 ***
 
-### 27.12.2016
-#### Erledigte Aufgaben:
-<ul>
-<li>
-C# Stadtplanverwaltung
-</li> 
-</ul>
-
-***
-
 ### 10.01.2017
 #### Erledigte Aufgaben:
 <ul>
-
+<li>
+Java Anwendung
+<ul>
+<li>User Registrierung, Login</li>
+</ul>
+</li> 
 </ul>
 
 ***
