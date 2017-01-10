@@ -156,12 +156,13 @@ C# Stadtplanverwaltung
 ***
 
 ### 10.01.2017
-#### Erledigte Aufgaben:
+#### Ausstehende Aufgaben:
 <ul>
 <li>
 Java Anwendung
 <ul>
 <li>User Registrierung, Login</li>
+<li>Benutzer Standortermittlung</li>
 </ul>
 </li> 
 </ul>
