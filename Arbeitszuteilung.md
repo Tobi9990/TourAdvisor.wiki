@@ -24,7 +24,7 @@ C# Anwendung
 <li> Physisches Modell (Tabellen erstellen)  -  erledigt </li>
 <li> C# Userinterface                       -   erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
-<li>  Auflistung der User, die sich eine Seehenswürdigkeit angesehen haben. - offen</li>
+<li>  Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - offen</li>
 </ul>
 Java Anwendung
 <ul>
