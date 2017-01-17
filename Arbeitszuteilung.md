@@ -1,4 +1,5 @@
 ### Egger
+C# Anwendung
 <ul>
 <li> Definition der Aufgabenpakete  -           erledigt </li>
 <li> Logisches Modell                          erledigt </li>
@@ -7,10 +8,16 @@
 <li> Sehenswürdigkeit ändern/löschen      -     erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
 </ul>
+Java Anwendung
+<ul>
+<li> User Registrierung, Login  -           offen</li>
+<li> Sehenswürdigkeiten anzeigen  -           offen</li>
+</ul>
 
 ***
 
 ### Hamzic
+C# Anwendung
 <ul>
 <li> Projektanforderung überarbeiten          - erledigt </li>
 <li> Überarbeitung des konzeptionellen Modells - erledigt </li>
@@ -18,6 +25,11 @@
 <li> C# Userinterface                       -   erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
 <li>  Auflistung der User, die sich eine Seehenswürdigkeit angesehen haben. - offen</li>
+</ul>
+Java Anwendung
+<ul>
+<li> User User Interface  -           offen</li>
+<li> Benutzer Standortermittlung  -           offen</li>
 </ul>
 
 ***
