@@ -195,7 +195,7 @@ Java Anwendung
 
 </ul>
 </li> 
-<ul><li> Android User Anwendung</li>
-</ul>
+<li> Android User Anwendung</li>
+
 
 </ul>
