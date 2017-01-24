@@ -192,8 +192,10 @@ Java Anwendung
 <li>User Registrierung, Login</li>
 <li>Benutzer Standortermittlung</li>
 
-</ul>
-<ul><li> Android User Anwendung</li>
+
 </ul>
 </li> 
+<ul><li> Android User Anwendung</li>
+</ul>
+
 </ul>
