@@ -170,7 +170,7 @@ Java Anwendung
 ***
 
 ### 17.01.2017
-#### Erledigte Aufgaben:
+#### Ausstehende Aufgaben:
 <ul>
 <li>
 Java Anwendung
@@ -182,3 +182,15 @@ Java Anwendung
 </ul>
 
 ***
+
+### 24.01.2017
+#### Erledigte Aufgaben:
+<ul>
+<li>
+Java Anwendung
+<ul>
+<li>User Registrierung, Login</li>
+<li>Benutzer Standortermittlung</li>
+</ul>
+</li> 
+</ul>
