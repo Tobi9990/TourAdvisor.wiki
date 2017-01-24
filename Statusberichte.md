@@ -191,7 +191,9 @@ Java Anwendung
 <ul>
 <li>User Registrierung, Login</li>
 <li>Benutzer Standortermittlung</li>
-<li> Android User Anwendung</li>
+
+</ul>
+<ul><li> Android User Anwendung</li>
 </ul>
 </li> 
 </ul>
