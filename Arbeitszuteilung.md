@@ -24,11 +24,11 @@ C# Anwendung
 <li> Physisches Modell (Tabellen erstellen)  -  erledigt </li>
 <li> C# Userinterface                       -   erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
-<li>  Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - offen</li>
+<li>  Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - erledigt</li>
 </ul>
 Java Anwendung
 <ul>
-<li> User User Interface  -           offen</li>
+<li> User User Interface  -           erledigt</li>
 <li> Benutzer Standortermittlung  -           offen</li>
 </ul>
 
