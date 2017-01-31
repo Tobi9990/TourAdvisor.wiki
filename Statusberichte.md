@@ -191,13 +191,23 @@ Java Anwendung
 <ul>
 <li>User Registrierung, Login</li>
 <li>Benutzer Standortermittlung</li>
-
-
 </ul>
 </li> 
-<li> Android User Anwendung</li>
-<ul><li> Benutzerstandortermittlung</li></ul>
-<ul><Li> LogIn </li></ul>
-
-
+<li> Android Anwendung</li>
+<ul><Li>User Registrierung </li></ul>
 </ul>
+
+***
+
+### 31.01.2017
+#### Erledigte Aufgaben:
+<ul>
+<li>
+Android Anwendung
+<ul> User Login </li></ul>
+<ul><li> Benutzerstandortermittlung</li></ul>
+</ul>
+</li> 
+</ul>
+
+***
