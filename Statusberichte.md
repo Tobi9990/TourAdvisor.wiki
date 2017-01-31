@@ -204,8 +204,9 @@ Java Anwendung
 <ul>
 <li>
 Android Anwendung
-<ul> User Login </li></ul>
-<ul><li> Benutzerstandortermittlung</li></ul>
+<ul>
+<li> User Login </li>
+<li> Benutzerstandortermittlung</li>
 </ul>
 </li> 
 </ul>
