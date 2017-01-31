@@ -48,7 +48,7 @@
 #### Ausstehende Aufgaben:
 <ul> 
 <li> C# Stadtplanverwaltung für einen Administrator </li> 
-<li> Java Fx Stadtplan Programm für User </li> 
+<li> Android User Stadtplan Programm </li> 
 </ul>
 
 ***
@@ -64,12 +64,12 @@ Business Logic:
 <li> Administrator kann Sehenswürdigkeiten in den Stadtplan eintragen. </li>
 </ul> 
 </li>
-<li> Java Fx User Interface </li>
+<li> Android User Interface </li>
 </ul> 
 #### Ausstehende Aufgaben:
 <ul>
 <li>
-Java Fx Business Logic
+Andriod Business Logic
 <ul>
 <li> Anzeige aller Sehenswürdigkeiten im Stadtplan </li>
 <li> Überprüfung ob neue Sehenswürdigkeiten hinzugefügt wurden. (Thread) </li>
@@ -159,7 +159,7 @@ C# Stadtplanverwaltung
 #### Ausstehende Aufgaben:
 <ul>
 <li>
-Java Anwendung
+Android Anwendung
 <ul>
 <li>User Registrierung, Login</li>
 <li>Benutzer Standortermittlung</li>
@@ -173,7 +173,7 @@ Java Anwendung
 #### Ausstehende Aufgaben:
 <ul>
 <li>
-Java Anwendung
+Android Anwendung
 <ul>
 <li>User Registrierung, Login</li>
 <li>Benutzer Standortermittlung</li>
@@ -187,14 +187,11 @@ Java Anwendung
 #### Erledigte Aufgaben:
 <ul>
 <li>
-Java Anwendung
+Android Anwendung
 <ul>
-<li>User Registrierung, Login</li>
-<li>Benutzer Standortermittlung</li>
+<li>User Registrierung</li>
 </ul>
 </li> 
-<li> Android Anwendung</li>
-<ul><Li>User Registrierung </li></ul>
 </ul>
 
 ***
