@@ -8,7 +8,7 @@ C# Anwendung
 <li> Sehenswürdigkeit ändern/löschen      -     erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
 </ul>
-Java Anwendung
+Android Anwendung
 <ul>
 <li> User Registrierung, Login  -           offen</li>
 <li> Sehenswürdigkeiten anzeigen  -           offen</li>
@@ -26,7 +26,7 @@ C# Anwendung
 <li> LogIn Administrator                   -    erledigt</li>
 <li>  Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - erledigt</li>
 </ul>
-Java Anwendung
+Android Anwendung
 <ul>
 <li> User User Interface  -           erledigt</li>
 <li> Benutzer Standortermittlung  -           offen</li>
