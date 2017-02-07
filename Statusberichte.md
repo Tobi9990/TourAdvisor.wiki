@@ -203,9 +203,19 @@ Android Anwendung
 Android Anwendung
 <ul>
 <li> User Login </li>
-<li> Benutzerstandortermittlung</li>
 </ul>
 </li> 
 </ul>
 
 ***
+
+### 07.02.2017
+#### Erledigte Aufgaben:
+<ul>
+<li>
+Android Anwendung
+<ul>
+<li>Benutzerstandortermittlung</li>
+</ul>
+</li> 
+</ul>
