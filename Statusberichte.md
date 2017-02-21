@@ -210,6 +210,17 @@ Android Anwendung
 ***
 
 ### 07.02.2017
+#### Ausstehende Aufgaben:
+<ul>
+<li>
+Android Anwendung
+<ul>
+<li>Benutzerstandortermittlung</li>
+</ul>
+</li> 
+</ul>
+
+### 21.02.2017
 #### Erledigte Aufgaben:
 <ul>
 <li>
