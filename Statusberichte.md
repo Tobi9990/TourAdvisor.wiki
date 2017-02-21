@@ -227,6 +227,7 @@ Android Anwendung
 Android Anwendung
 <ul>
 <li>Benutzerstandortermittlung</li>
+<li>Bemerkung: WebService noch fehlerhaft... </li>
 </ul>
 </li> 
 </ul>
