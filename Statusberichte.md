@@ -239,8 +239,8 @@ Android Anwendung
 #### Ausstehende Aufgaben:
 <ul>
 <li>
-Fehlerbehebung WebService
-Stadtplanverwaltung nach möglichen Fehlern untersuchen
+<li>Fehlerbehebung WebService</li>
+<li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
 <ul>
 
 </ul>
