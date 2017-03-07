@@ -233,7 +233,7 @@ Android Anwendung
 </ul>
 
 
-
+*** 
 
 ### 28.02.2017
 #### Ausstehende Aufgaben:
@@ -242,10 +242,11 @@ Android Anwendung
 <li>Fehlerbehebung WebService</li>
 <li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
 <ul>
-
 </ul>
 </li> 
 </ul>
+
+*** 
 
 ### 07.03.2017
 #### Ausstehende Aufgaben:
@@ -254,7 +255,8 @@ Android Anwendung
 <li>Fehlerbehebung WebService</li>
 <li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
 <ul>
-
 </ul>
 </li> 
 </ul>
+
+*** 
