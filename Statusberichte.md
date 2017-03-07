@@ -246,3 +246,15 @@ Android Anwendung
 </ul>
 </li> 
 </ul>
+
+### 07.03.2017
+#### Ausstehende Aufgaben:
+<ul>
+
+<li>Fehlerbehebung WebService</li>
+<li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
+<ul>
+
+</ul>
+</li> 
+</ul>
