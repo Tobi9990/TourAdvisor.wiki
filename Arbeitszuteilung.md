@@ -8,6 +8,7 @@ C# Anwendung
 <li> Sehenswürdigkeit ändern/löschen      -     erledigt </li>
 <li> LogIn Administrator                   -    erledigt</li>
 </ul>
+Java WebService - erledigt
 Android Anwendung
 <ul>
 <li> User Registrierung, Login  -           erledigt</li>
