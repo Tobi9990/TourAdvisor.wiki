@@ -10,8 +10,8 @@ C# Anwendung
 </ul>
 Android Anwendung
 <ul>
-<li> User Registrierung, Login  -           offen</li>
-<li> Sehenswürdigkeiten anzeigen  -           offen</li>
+<li> User Registrierung, Login  -           erledigt</li>
+<li> Sehenswürdigkeiten anzeigen  -           erledigt</li>
 </ul>
 
 ***
@@ -29,7 +29,7 @@ C# Anwendung
 Android Anwendung
 <ul>
 <li> User User Interface  -           erledigt</li>
-<li> Benutzer Standortermittlung  -           offen</li>
+<li> Benutzer Standortermittlung  -           erledigt</li>
 </ul>
 
 ***
