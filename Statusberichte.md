@@ -4,6 +4,7 @@
 <li> Konzeptionelles Modell wurde erstellt </li> 
 <li> Mockups wurden vorgearbeitet </li> 
 </ul>
+
 #### Ausstehende Aufgaben:
 <ul>
 <li> Logisches und Physisches Modell </li> 
@@ -18,6 +19,7 @@
 <ul>
 <li> Arbeitszuteilung </li> 
 </ul>
+
 #### Ausstehende Aufgaben:
 <ul> 
 <li> Definition der Arbeitspakete </li> 
@@ -33,6 +35,7 @@
 <li> Überarbeitung des Konzeptuellen Modells </li> 
 <li> Logisches Modell </li> 
 </ul>
+
 #### Ausstehende Aufgaben:
 <ul>
 <li> Physisches Modell </li> 
@@ -45,6 +48,7 @@
 <ul>
 <li> Physisches Modell </li> 
 </ul>
+
 #### Ausstehende Aufgaben:
 <ul> 
 <li> C# Stadtplanverwaltung für einen Administrator </li> 
@@ -66,6 +70,7 @@ Business Logic:
 </li>
 <li> Android User Interface </li>
 </ul> 
+
 #### Ausstehende Aufgaben:
 <ul>
 <li>
@@ -132,6 +137,7 @@ C# Stadtplanverwaltung
 </ul>
 </li> 
 </ul>
+
 #### Ausstehende Aufgaben:
 <ul>
 <li>
