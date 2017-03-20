@@ -1,12 +1,12 @@
 # TourAdvisor Wiki
 
-###[Projektanforderung](https://github.com/Tobi9990/TourAdvisor/wiki/Projektanforderung)
+### [Projektanforderung](https://github.com/Tobi9990/TourAdvisor/wiki/Projektanforderung)
 
-###[Meilensteine](https://github.com/Tobi9990/TourAdvisor/wiki/Meilensteine)
+### [Meilensteine](https://github.com/Tobi9990/TourAdvisor/wiki/Meilensteine)
 
-###[Statusberichte](https://github.com/Tobi9990/TourAdvisor/wiki/Statusberichte)
+### [Statusberichte](https://github.com/Tobi9990/TourAdvisor/wiki/Statusberichte)
 
-###[Arbeitszuteilung](https://github.com/Tobi9990/TourAdvisor/wiki/Arbeitszuteilung)
+### [Arbeitszuteilung](https://github.com/Tobi9990/TourAdvisor/wiki/Arbeitszuteilung)
 
 ## Mockups
 ### [WPF Anwendung](https://github.com/Tobi9990/TourAdvisor/wiki/WpfAnwendung)
