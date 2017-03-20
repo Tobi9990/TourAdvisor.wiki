@@ -43,7 +43,7 @@
 
 ***
 
-### 8-11-2016:
+### 08-11-2016:
 #### Erledigte Aufgabe:
 <ul>
 <li> Physisches Modell </li> 
@@ -161,7 +161,7 @@ C# Stadtplanverwaltung
 
 ***
 
-### 10.01.2017
+### 10-01-2017
 #### Ausstehende Aufgaben:
 <ul>
 <li>
@@ -175,7 +175,7 @@ Android Anwendung
 
 ***
 
-### 17.01.2017
+### 17-01-2017
 #### Ausstehende Aufgaben:
 <ul>
 <li>
@@ -189,7 +189,7 @@ Android Anwendung
 
 ***
 
-### 24.01.2017
+### 24-01-2017
 #### Erledigte Aufgaben:
 <ul>
 <li>
@@ -202,7 +202,7 @@ Android Anwendung
 
 ***
 
-### 31.01.2017
+### 31-01-2017
 #### Erledigte Aufgaben:
 <ul>
 <li>
@@ -215,7 +215,7 @@ Android Anwendung
 
 ***
 
-### 07.02.2017
+### 07-02-2017
 #### Ausstehende Aufgaben:
 <ul>
 <li>
@@ -226,7 +226,7 @@ Android Anwendung
 </li> 
 </ul>
 
-### 21.02.2017
+### 21-02-2017
 #### Erledigte Aufgaben:
 <ul>
 <li>
@@ -241,7 +241,7 @@ Android Anwendung
 
 *** 
 
-### 28.02.2017
+### 28-02-2017
 #### Ausstehende Aufgaben:
 <ul>
 
@@ -254,12 +254,24 @@ Android Anwendung
 
 *** 
 
-### 07.03.2017
+### 07-03-2017
 #### Ausstehende Aufgaben:
 <ul>
 
 <li>Fehlerbehebung WebService</li>
 <li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
+<ul>
+</ul>
+</li> 
+</ul>
+
+*** 
+
+### 21-03-2017
+#### Ausstehende Aufgaben:
+<ul>
+<li>Java REST WebService Bug Fixing</li>
+<li>C# Anwendung Bug Fixing</li>
 <ul>
 </ul>
 </li> 
