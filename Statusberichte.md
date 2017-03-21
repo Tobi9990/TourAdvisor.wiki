@@ -260,6 +260,7 @@ Android Anwendung
 
 <li>Fehlerbehebung WebService</li>
 <li>Stadtplanverwaltung nach möglichen Fehlern untersuchen</li>
+<li>Abschlusspräsentation TourAdvisor</li>
 <ul>
 </ul>
 </li> 
@@ -272,6 +273,7 @@ Android Anwendung
 <ul>
 <li>Java REST WebService Bug Fixing</li>
 <li>C# Anwendung Bug Fixing</li>
+<li>Abschlusspräsentation TourAdvisor</li>
 <ul>
 </ul>
 </li> 
