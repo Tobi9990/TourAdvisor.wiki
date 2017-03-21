@@ -1,14 +1,25 @@
 ### Egger
-C# Anwendung
+
+Datenmodellierung
 <ul>
 <li> Definition der Aufgabenpakete  -           erledigt </li>
 <li> Logisches Modell                          erledigt </li>
 <li> Physisches Modell (Oracle Spatial)  -      erledigt </li>
+</ul>
+
+C# Anwendung
+<ul>
+<li> Administrator Login                   -    erledigt</li>
+<li> Anzeige aller Sehenswürdigkeiten und User      -     erledigt </li>
 <li> Sehenswürdigkeit hinzufügen         -      erledigt </li>
 <li> Sehenswürdigkeit ändern/löschen      -     erledigt </li>
-<li> LogIn Administrator                   -    erledigt</li>
 </ul>
-Java WebService - erledigt
+
+Java WebService
+<ul>
+<li> User, Admin Anmeldedaten überprüfen     -     erledigt </li>
+<li> User mit angesehenen Sehenswürdigkeiten in die Datenbank speichern     -     erledigt </li>
+</ul>
 
 Android Anwendung
 <ul>
@@ -19,18 +30,24 @@ Android Anwendung
 ***
 
 ### Hamzic
-C# Anwendung
+
+Datenmodellierung
 <ul>
 <li> Projektanforderung überarbeiten          - erledigt </li>
 <li> Überarbeitung des konzeptionellen Modells - erledigt </li>
 <li> Physisches Modell (Tabellen erstellen)  -  erledigt </li>
-<li> C# Userinterface                       -   erledigt </li>
-<li> LogIn Administrator                   -    erledigt</li>
-<li>  Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - erledigt</li>
 </ul>
+
+C# Anwendung
+<ul>
+<li> C# User Interface                       -   erledigt </li>
+<li> Administrator Login                   -    erledigt</li>
+<li> Auflistung der User, die sich eine Sehenswürdigkeit angesehen haben. - erledigt</li>
+</ul>
+
 Android Anwendung
 <ul>
-<li> User User Interface  -           erledigt</li>
+<li> User Interface  -           erledigt</li>
 <li> Benutzer Standortermittlung  -           erledigt</li>
 </ul>
 
