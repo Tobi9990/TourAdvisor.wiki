@@ -24,7 +24,7 @@ Java WebService
 Android Anwendung
 <ul>
 <li> User Registrierung, Login  -           erledigt</li>
-<li> Sehenswürdigkeiten anzeigen  -           erledigt</li>
+<li> Alle Sehenswürdigkeiten anzeigen  -           erledigt</li>
 </ul>
 
 ***
@@ -48,7 +48,7 @@ C# Anwendung
 Android Anwendung
 <ul>
 <li> User Interface  -           erledigt</li>
-<li> Benutzer Standortermittlung  -           erledigt</li>
+<li> Standort des Benutzers ermitteln  -           erledigt</li>
 </ul>
 
 ***
