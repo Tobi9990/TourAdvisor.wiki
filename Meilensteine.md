@@ -2,5 +2,5 @@
 #### [Projekt Datenmodellierung](https://github.com/Tobi9990/TourAdvisor/milestone/4) erledigt
 #### [Finalisierung der C# Anwendung (Admin)](https://github.com/Tobi9990/TourAdvisor/milestone/6) erledigt
 #### [Finalisierung der Android Anwendung (User)](https://github.com/Tobi9990/TourAdvisor/milestone/9) erledigt
-#### [Abschluss Präsentation TourAdvisor](https://github.com/Tobi9990/TourAdvisor/milestone/10) offen
+#### [Abschlusspräsentation TourAdvisor](https://github.com/Tobi9990/TourAdvisor/milestone/10) offen
 
