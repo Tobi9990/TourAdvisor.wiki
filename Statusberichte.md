@@ -279,4 +279,15 @@ Android Anwendung
 </li> 
 </ul>
 
-*** 
+*** ### 28-03-2017
+#### Ausstehende Aufgaben:
+<ul>
+<li>Java REST WebService Bug Fixing</li>
+<li>C# Anwendung Bug Fixing</li>
+<li>Abschlusspräsentation TourAdvisor</li>
+<ul>
+</ul>
+</li> 
+</ul>
+
+***
